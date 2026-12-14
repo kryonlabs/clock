@@ -1,0 +1,5 @@
+{
+  "prepare": "zx_clock_prepare",
+  "ui": true,
+  "android": { "sources": ["android.c"], "java": ["ClockScheduler.java"] }
+}

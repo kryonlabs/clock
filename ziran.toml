@@ -1,0 +1,36 @@
+[app]
+id = "clock"
+source = "src/app.tsx"
+api = 1
+sequence = 1
+ui = true
+
+[entries]
+guest = "src/guest.tsx"
+
+[dependencies]
+"ziran/app" = "a52b91a1947ab7090572605fe5f14c700bce4d56"
+"ziran/color" = "809f1547c978c4c0c9286f970ae7f9c1f00925c1"
+"ziran/host" = "769588508ceb7348a469175133ec5fc1bda74b0a"
+"ziran/icons" = "ff71fdf5a6a85eb9f4679329ea710d83879dbda8"
+"ziran/i18n" = "a5251073aee41b76c78d635c6573c1bac3b2e165"
+"ziran/json" = "e267d4c3023c621f344cf6c7acce5fa7f7c6a996"
+"ziran/mui" = "ed375acdf020afaac6f5573b150476fc21689b87"
+"ziran/react" = "76c472a2786a3db16ddff909bd322ddcff3f6a8c"
+"ziran/storage" = "184096bc7005d13360abf808d00c60defdade56f"
+"ziran/text" = "5f8889f5c890c00466f8cbfe956e102eaa78a84e"
+"ziran/theme" = "d413670f5c39ff1ed51b433cc657352efbe4f142"
+"ziran/time" = "cd9b64f306c1e7185836267a837bfbfd9a63abf1"
+"ziran/ui" = "4d5b3cd11971b0e00d1c96f2c6bdc9bddc7bcdad"
+
+[services]
+clock = "provider/clock"
+
+[sources]
+"ziran/mui" = "../../../modules/mui"
+"ziran/react" = "../../../modules/react"
+
+[imports]
+"@mui/material" = "ziran/mui/material"
+react = "ziran/react"
+"react-native" = "ziran/react/native"

@@ -1,0 +1,20 @@
+ZIRAN ?= ../../../ziran
+BUILD_DIR ?= $(CURDIR)/build
+.PHONY: all check linux android web
+all:
+	mkdir -p $(BUILD_DIR)
+	$(ZIRAN) build src/app.tsx --target zx -o $(BUILD_DIR)/clock.zx
+check:
+	$(ZIRAN) check src/app.tsx
+	$(ZIRAN) check src/guest.tsx
+	$(ZIRAN) check src/android.tsx
+linux:
+	mkdir -p $(BUILD_DIR)
+	$(ZIRAN) build src/app.tsx --target native -o $(BUILD_DIR)/clock
+web:
+	$(ZIRAN) build src/app.tsx --target web -o $(BUILD_DIR)/clock-web
+android:
+	ZIRAN_ANDROID_APK=$(BUILD_DIR)/clock.apk \
+	ZIRAN_ANDROID_PACKAGE=org.kryonlabs.clock \
+	ZIRAN_ANDROID_MANIFEST=$(CURDIR)/packaging/android/AndroidManifest.xml \
+	../../../android/build.sh build $(CURDIR)/src/android.tsx
