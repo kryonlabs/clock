@@ -12,6 +12,7 @@ import {
 } from "./stopwatch";
 
 interface Host {
+  inheritTheme?: boolean;
   state: State;
   face: (now: number) => Face;
   subscribe: (tick: () => boolean) => () => void;
@@ -581,10 +582,12 @@ export function Clock(props: Host) {
         </Box>
         <Box className="cl-scroll">
           <Typography className="cl-section">Look &amp; feel</Typography>
-          {setting("Customize appearance", themes[state.theme], {
-            ...state,
-            theme: (state.theme + 1) % 3
-          })}
+          {props.inheritTheme
+            ? null
+            : setting("Customize appearance", themes[state.theme], {
+                ...state,
+                theme: (state.theme + 1) % 3
+              })}
           {setting(
             "Customize widget colors",
             ["System", "Copper", "Sky", "Mint"][state.widget],
@@ -643,11 +646,13 @@ export function Clock(props: Host) {
   return (
     <Box
       className={
-        state.theme === 1
-          ? "cl-panel cl-blue"
-          : state.theme === 2
-            ? "cl-panel cl-green"
-            : "cl-panel"
+        props.inheritTheme
+          ? "cl-panel"
+          : state.theme === 1
+            ? "cl-panel cl-blue"
+            : state.theme === 2
+              ? "cl-panel cl-green"
+              : "cl-panel"
       }
     >
       <Box className="cl-toolbar">

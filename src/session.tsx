@@ -22,7 +22,8 @@ export function face(now: number) {
 
 export function session(
   documents: DocumentStorage,
-  schedule?: (request: string) => string | undefined
+  schedule?: (request: string) => string | undefined,
+  inheritTheme = false
 ) {
   const filename = "clock.json";
   const state = signal(initial());
@@ -155,6 +156,7 @@ export function session(
             schedule("dismiss");
           }
         }}
+        inheritTheme={inheritTheme}
         face={face}
         state={state.value}
         save={save}

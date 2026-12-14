@@ -4,8 +4,8 @@
   display: flex;
   flex-direction: column;
   min-height: 0;
-  color: #fff9f6;
-  background: #211b18;
+  color: var(--mui-text, #fff9f6);
+  background: var(--mui-surface, #211b18);
 }
 .clock-root p {
   margin: 0;
@@ -29,7 +29,7 @@
   flex-shrink: 0;
   flex: 1;
   width: 100%;
-  background-color: #211b18;
+  background-color: var(--mui-surface, #211b18);
 }
 .clock-root .cl-body {
   display: flex;
@@ -91,7 +91,7 @@
   flex-shrink: 0;
   flex-direction: row;
   align-items: center;
-  background-color: #432b1d;
+  background-color: var(--mui-surface-container, #432b1d);
   height: 76px;
 }
 .clock-root .cl-add-row {
@@ -137,37 +137,38 @@
 .clock-root .cl-display {
   font-size: 44px;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-date {
   font-size: 17px;
   text-align: center;
-  color: #d5c4b9;
+  color: var(--mui-text-secondary, #d5c4b9);
 }
 .clock-root .cl-empty {
   font-size: 17px;
   text-align: center;
-  color: #d5c4b9;
+  color: var(--mui-text-secondary, #d5c4b9);
   margin-top: 110px;
 }
 .clock-root .cl-digits {
   font-size: 47px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-period {
   padding-bottom: 6px;
   font-size: 21px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-caption {
   font-size: 16px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-note {
   font-size: 14px;
-  color: #ddcabb;
+  color: var(--mui-text-secondary, #ddcabb);
 }
-.clock-root .cl-on {
+.clock-root .cl-on,
+.clock-root button.cl-on {
   display: flex;
   flex-shrink: 0;
   width: 52px;
@@ -176,10 +177,11 @@
   padding: 3px;
   flex-direction: row;
   align-items: center;
-  background-color: #cf854d;
+  background: var(--mui-primary-main, #cf854d);
   justify-content: flex-end;
 }
-.clock-root .cl-off {
+.clock-root .cl-off,
+.clock-root button.cl-off {
   display: flex;
   flex-shrink: 0;
   width: 52px;
@@ -188,9 +190,9 @@
   padding: 3px;
   flex-direction: row;
   align-items: center;
-  background-color: #564e4a;
+  background: var(--mui-surface-container, #564e4a);
   border-width: 2px;
-  border-color: #928780;
+  border-color: var(--mui-outline, #928780);
 }
 .clock-root .cl-knob-on {
   display: flex;
@@ -199,7 +201,7 @@
   border-radius: 14px;
   width: 24px;
   height: 24px;
-  background-color: #fff9f6;
+  background-color: var(--mui-primary-contrast, #fff9f6);
 }
 .clock-root .cl-knob {
   display: flex;
@@ -208,7 +210,7 @@
   border-radius: 14px;
   width: 17px;
   height: 17px;
-  background-color: #a39b95;
+  background-color: var(--mui-text-secondary, #a39b95);
 }
 .clock-root .cl-tab {
   display: flex;
@@ -223,22 +225,22 @@
 .clock-root .cl-icon {
   font-size: 25px;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-icon-on {
   font-size: 25px;
   text-align: center;
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
 }
 .clock-root .cl-tab-name {
   font-size: 12px;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-tab-on {
   font-size: 12px;
   text-align: center;
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
 }
 .clock-root .cl-key {
   display: flex;
@@ -262,7 +264,7 @@
   width: 46px;
   height: 48px;
 }
-.clock-root .cl-add {
+.clock-root .cl-panel .cl-add {
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -270,7 +272,7 @@
   justify-content: center;
   min-height: 44px;
   border-radius: 17px;
-  background-color: #cf854d;
+  background: var(--mui-primary-main, #cf854d);
   width: 58px;
   height: 58px;
 }
@@ -285,7 +287,7 @@
   width: 46px;
   height: 48px;
 }
-.clock-root .cl-primary {
+.clock-root .cl-panel .cl-primary {
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -296,9 +298,9 @@
   min-width: 92px;
   padding-left: 15px;
   padding-right: 15px;
-  background-color: #cf854d;
+  background: var(--mui-primary-main, #cf854d);
 }
-.clock-root .cl-secondary {
+.clock-root .cl-panel .cl-secondary {
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -309,9 +311,9 @@
   min-width: 92px;
   padding-left: 15px;
   padding-right: 15px;
-  background-color: #432b1d;
+  background: var(--mui-surface-container, #432b1d);
 }
-.clock-root .cl-stop {
+.clock-root .cl-panel .cl-stop {
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -322,7 +324,7 @@
   min-width: 92px;
   padding-left: 15px;
   padding-right: 15px;
-  background-color: #b84246;
+  background: var(--mui-error-main, #b84246);
 }
 .clock-root .cl-day {
   display: flex;
@@ -335,7 +337,7 @@
   height: 36px;
   width: 34px;
 }
-.clock-root .cl-day-on {
+.clock-root .cl-panel .cl-day-on {
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -345,7 +347,7 @@
   border-radius: 24px;
   height: 36px;
   width: 34px;
-  background-color: #cf854d;
+  background: var(--mui-primary-main, #cf854d);
 }
 .clock-root .cl-selected {
   display: flex;
@@ -369,43 +371,43 @@
   width: 100%;
   text-align: center;
   font-size: 16px;
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
 }
 .clock-root .cl-tool-text {
   width: 100%;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 25px;
 }
 .clock-root .cl-play-text {
   width: 100%;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 25px;
 }
 .clock-root .cl-add-text {
   width: 100%;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-primary-contrast, #fff9f6);
   font-size: 30px;
 }
 .clock-root .cl-primary-text {
   width: 100%;
   text-align: center;
   font-size: 17px;
-  color: #fff9f6;
+  color: var(--mui-primary-contrast, #fff9f6);
 }
 .clock-root .cl-secondary-text {
   width: 100%;
   text-align: center;
   font-size: 17px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-stop-text {
   width: 100%;
   text-align: center;
   font-size: 17px;
-  color: #fff9f6;
+  color: var(--mui-error-contrast, #fff9f6);
 }
 .clock-root .cl-laps {
   display: flex;
@@ -432,7 +434,7 @@
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
-  background-color: #2b2a30;
+  background-color: var(--mui-surface-raised, #2b2a30);
   border-radius: 28px;
   padding: 22px;
   width: 100%;
@@ -441,15 +443,15 @@
 }
 .clock-root .cl-title {
   font-size: 23px;
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
   margin-bottom: 8px;
 }
 .clock-root .cl-option-text {
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 17px;
 }
 .clock-root .cl-selected-text {
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
   font-size: 17px;
 }
 .clock-root .cl-field {
@@ -461,21 +463,21 @@
   gap: 5px;
 }
 .clock-root .cl-number {
-  background-color: #403d45;
+  background-color: var(--mui-surface-container, #403d45);
   border-radius: 12px;
   padding: 10px;
   height: 50px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 23px;
   width: 100%;
   text-align: center;
 }
 .clock-root .cl-label {
-  background-color: #403d45;
+  background-color: var(--mui-surface-container, #403d45);
   border-radius: 12px;
   padding: 10px;
   height: 50px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 19px;
   width: 100%;
 }
@@ -488,23 +490,23 @@
 .clock-root .cl-day-text {
   width: 100%;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 15px;
 }
 .clock-root .cl-day-on-text {
   width: 100%;
   text-align: center;
-  color: #fff9f6;
+  color: var(--mui-primary-contrast, #fff9f6);
   font-size: 15px;
 }
 .clock-root .cl-error {
   font-size: 14px;
-  color: #ffb4a3;
+  color: var(--mui-error-main, #ffb4a3);
   text-align: center;
 }
 .clock-root .cl-number input,
 .clock-root .cl-label input {
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   background: transparent;
   width: 100%;
   min-width: 0;
@@ -566,7 +568,7 @@
   padding: 46px 0;
 }
 .clock-root .cl-big {
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 60px;
 }
 .clock-root .cl-display {
@@ -577,7 +579,7 @@
   min-height: 36px;
 }
 .clock-root .cl-next-text {
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
   font-size: 17px;
   text-align: center;
 }
@@ -587,11 +589,11 @@
   align-items: center;
   justify-content: space-between;
   min-height: 62px;
-  border-top: 1px solid #50453f;
+  border-top: 1px solid var(--mui-divider, #50453f);
 }
 .clock-root .cl-world {
   font-size: 25px;
-  color: #fff9f6;
+  color: var(--mui-text, #fff9f6);
 }
 .clock-root .cl-key-text {
   width: 100%;
@@ -608,13 +610,15 @@
   justify-content: center;
   align-items: center;
 }
-.clock-root .cl-start {
-  background: #cf854d;
+.clock-root .cl-panel .cl-start {
+  background: var(--mui-primary-main, #cf854d);
+}
+.clock-root .cl-start-text {
+  color: var(--mui-primary-contrast, #fff9f6);
 }
 .clock-root .cl-start-text,
 .clock-root .cl-stop-text {
   font-size: 24px;
-  color: #fff9f6;
   width: 100%;
   text-align: center;
 }
@@ -632,7 +636,7 @@
   position: absolute;
   top: 48px;
   right: 12px;
-  background: #432b1d;
+  background: var(--mui-surface-container, #432b1d);
   border-radius: 16px;
   width: 194px;
   padding: 12px;
@@ -651,15 +655,15 @@
 .clock-root .cl-settings {
   display: flex;
   flex-direction: column;
-  background: #211b18;
-  color: #fff9f6;
+  background: var(--mui-surface, #211b18);
+  color: var(--mui-text, #fff9f6);
   flex: 1;
   min-height: 0;
   height: 100%;
   padding-top: 14px;
 }
 .clock-root .cl-section {
-  color: #cf854d;
+  color: var(--mui-primary-main, #cf854d);
   font-size: 15px;
   padding: 20px 0 10px;
 }
@@ -680,7 +684,7 @@
   gap: 5px;
 }
 .clock-root .cl-setting .cl-note {
-  color: #baaba4;
+  color: var(--mui-text-secondary, #baaba4);
 }
 .clock-root .cl-number,
 .clock-root .cl-label,

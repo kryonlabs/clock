@@ -6,7 +6,8 @@ import { session } from "./session";
 
 const clock = session(
   documentClient("", service("storage")),
-  service("clock-schedule")
+  service("clock-schedule"),
+  true
 );
 
 export function hostedView() {
