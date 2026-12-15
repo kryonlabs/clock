@@ -1,4 +1,4 @@
-ZIRAN ?= ../../../ziran
+ZIRAN ?= ../../ziran/ziran
 BUILD_DIR ?= $(CURDIR)/build
 .PHONY: all check linux android web
 all:
@@ -17,4 +17,4 @@ android:
 	ZIRAN_ANDROID_APK=$(BUILD_DIR)/clock.apk \
 	ZIRAN_ANDROID_PACKAGE=org.kryonlabs.clock \
 	ZIRAN_ANDROID_MANIFEST=$(CURDIR)/packaging/android/AndroidManifest.xml \
-	../../../android/build.sh build $(CURDIR)/src/android.tsx
+	../../ziran/android/build.sh build $(CURDIR)/src/android.tsx

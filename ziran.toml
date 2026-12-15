@@ -27,8 +27,8 @@ guest = "src/guest.tsx"
 clock = "provider/clock"
 
 [sources]
-"ziran/mui" = "../../../modules/mui"
-"ziran/react" = "../../../modules/react"
+"ziran/mui" = "../../ziran/modules/mui"
+"ziran/react" = "../../ziran/modules/react"
 
 [imports]
 "@mui/material" = "ziran/mui/material"

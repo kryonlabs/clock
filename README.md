@@ -2,7 +2,7 @@
 
 Clock runs as a standalone Ziran app and as a Werkzeug guest. Both use `src/Clock.tsx` and the same model for world clocks, alarms, stopwatch laps and countdown timers. Each host keeps its own private `clock.json`. On first use the guest reads an existing `stopwatch.txt` from its own storage.
 
-From `apps/kryon/clock` in the SDK checkout, run `../../../ziran install`, then `make -j1 check linux web android`. The Android build uses the SDK Android toolchain and produces `build/clock.apk`. The Android package is `org.kryonlabs.clock`.
+From `../kryon/clock` in the SDK checkout, run `../../ziran/ziran install`, then `make -j1 check linux web android`. The Android build uses the SDK Android toolchain and produces `build/clock.apk`. The Android package is `org.kryonlabs.clock`.
 
 On Android the host schedules alerts with AlarmManager. Allow notifications and exact alarms when prompted. Dismiss a ringing alert in Clock or from its notification. The Android provider restores future alerts after a reboot and recalculates repeating alarms when the local time zone changes. On Linux and web, leave Clock open for in-app alerts. Widget colors apply to the Werkzeug home widget.
 
