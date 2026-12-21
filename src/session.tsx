@@ -142,12 +142,23 @@ export function session(
     poll();
   }
   function frame() {
+    const previous = state.value;
+    const wasBusy = busy.value;
+    const message = status.value;
     if (!version && !failed) {
       load();
     }
     poll();
-    return tick ? tick() : false;
+    const changed = tick ? tick() : false;
+    return (
+      changed ||
+      state.value !== previous ||
+      busy.value !== wasBusy ||
+      status.value !== message
+    );
   }
+  // Read the local document before creating the first usable view.
+  load();
   const render = createRoot(() => (
     <main className="clock-root" onFrame={frame}>
       <Clock
