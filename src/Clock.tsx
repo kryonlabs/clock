@@ -522,28 +522,30 @@ export function Clock(props: Host) {
               turn(0);
             }}
           />
-          {options.slice(page, page + 8).map((option) => {
-            const selected = chosen.includes(option.zone);
-            return (
-              <Key
-                key={option.zone}
-                text={(selected ? "☑  " : "☐  ") + option.name}
-                style={selected ? "cl-selected" : "cl-option"}
-                click={() =>
-                  select(
-                    selected
-                      ? chosen.filter((n) => n !== option.zone)
-                      : [...chosen, option.zone]
-                  )
-                }
-              />
-            );
-          })}
-          <Box className="cl-row">
-            {page > 0 ? <Key text="Previous" click={() => turn(page - 8)} /> : null}
-            {page + 8 < options.length ? (
-              <Key text="Next" click={() => turn(page + 8)} />
-            ) : null}
+          <Box className="cl-cities">
+            {options.slice(page, page + 8).map((option) => {
+              const selected = chosen.includes(option.zone);
+              return (
+                <Key
+                  key={option.zone}
+                  text={(selected ? "☑  " : "☐  ") + option.name}
+                  style={selected ? "cl-selected" : "cl-option"}
+                  click={() =>
+                    select(
+                      selected
+                        ? chosen.filter((n) => n !== option.zone)
+                        : [...chosen, option.zone]
+                    )
+                  }
+                />
+              );
+            })}
+            <Box className="cl-row">
+              {page > 0 ? <Key text="Previous" click={() => turn(page - 8)} /> : null}
+              {page + 8 < options.length ? (
+                <Key text="Next" click={() => turn(page + 8)} />
+              ) : null}
+            </Box>
           </Box>
           <Box className="cl-end">
             <Key text="Cancel" click={() => open("")} />

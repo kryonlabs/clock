@@ -530,7 +530,16 @@
   overflow-y: auto;
 }
 .clock-root .cl-sheet {
+  flex-shrink: 1;
+  min-height: 0px;
   max-height: 100%;
+}
+.clock-root .cl-cities {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-height: 0px;
+  overflow-y: auto;
 }
 .clock-root .cl-off {
   border-style: solid;
